@@ -1,0 +1,48 @@
+{
+  "title": "Cross-Stitch Aida Count, Knitting Gauge & Stitch Chart Reference",
+  "headers": [
+    "Fabric / Yarn Weight",
+    "Stitches per Inch",
+    "100-Stitch Width",
+    "Recommended Strands / Needles",
+    "Typical Project"
+  ],
+  "rows": [
+    [
+      "11-Count Aida",
+      "11 sts/in",
+      "9.09 in (23.1 cm)",
+      "3\u20134 strands DMC",
+      "Beginner samplers, kids"
+    ],
+    [
+      "14-Count Aida (Standard)",
+      "14 sts/in",
+      "7.14 in (18.1 cm)",
+      "2 strands DMC",
+      "Framed portraits, gifts"
+    ],
+    [
+      "16-Count Aida",
+      "16 sts/in",
+      "6.25 in (15.9 cm)",
+      "2 strands DMC",
+      "Detailed wall art"
+    ],
+    [
+      "18-Count Aida",
+      "18 sts/in",
+      "5.56 in (14.1 cm)",
+      "2 strands DMC",
+      "Fine photo conversions"
+    ],
+    [
+      "Worsted Weight Knitting",
+      "4.5\u20135 sts/in",
+      "20\u201322 in",
+      "US 7\u20139 (4.5\u20135.5 mm)",
+      "Colorwork sweaters, blankets"
+    ]
+  ],
+  "tool": "https://knitpatternlab.com/"
+}
